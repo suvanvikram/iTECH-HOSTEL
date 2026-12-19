@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix iTech Hostel",
+  "description": "College hostel portal prototype for booking special-food tokens, monitoring vending machine stock, and managing maintenance complaints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
